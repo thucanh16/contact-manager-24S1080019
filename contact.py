@@ -1,3 +1,5 @@
+#contacts.py
+# khai báo danh sách danh bạ cục bộ phonebook = []
 def main():
     """Hiển thị menu chức năng và chạy chương trình."""
     print("--- ỨNG DỤNG QUẢN LÝ DANH BẠ ---")
@@ -26,4 +28,3 @@ def main():
 # Điểm khởi chạy của chương trình
 if __name__ == "__main__":
     main()
-    
